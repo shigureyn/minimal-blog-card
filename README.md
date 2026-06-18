@@ -6,7 +6,7 @@
 
 <div align="center">
   <h3>
-    <a href="https://your-demo-link.com">
+    <a href="https://shigureyn.github.io/minimal-blog-card/">
       Demo
     </a>
     <span> | </span>
@@ -33,7 +33,7 @@
 
 ## Overview
 
-![screenshot](./screenshot.png)
+![screenshot](./images/screenshot.jpg)
 
 This is a responsive minimal blog card built as part of the devChallenges.io Minimal Blog Card challenge.
 
